@@ -419,7 +419,7 @@ impl MatchData {
         // `Vec` is guaranteed to not allocate.
         //
         // We use a non-empty slice since it is otherwise difficult
-        // to guarantee getting a dereferencable pointer. Which makes
+        // to guarantee getting a dereferenceable pointer. Which makes
         // sense, because the slice is empty, the pointer should never be
         // dereferenced!
         //
